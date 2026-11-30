@@ -3,7 +3,7 @@
 Budget: <= 2.5 h wall on 2 threads, CPU only, on a shared 8-core machine. Measured wall:
 football 862 s, hoops 1,396 s, synthetic 2,633 s, variants 721 + 890 + 262 s; total **6,764 s (1.88 h)**.
 
-Reproduce (data are cached in `$SCALEPROBIT_DATA`, default `~/projects/oss/_data`, never in the repo):
+Reproduce (data are cached in `$SCALEPROBIT_DATA`, default `~/projects/science/papers/oss/_data`, never in the repo):
 
 ```
 python -m bench.run_football

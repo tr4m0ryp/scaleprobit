@@ -191,7 +191,7 @@ at once, at some subsampled size) **failed on both real datasets**.
 ## Reproduce
 
 Run with Python 3.12, NumPy 2.5.4, SciPy 1.18.1, scikit-learn 1.9.1 and LightGBM 4.7.0 on 2 CPU threads (about 1.9 h
-wall in total). Public data are downloaded into `$SCALEPROBIT_DATA` (default `~/projects/oss/_data`), never into the
+wall in total). Public data are downloaded into `$SCALEPROBIT_DATA` (default `~/projects/science/papers/oss/_data`), never into the
 repository.
 
 ```bash
